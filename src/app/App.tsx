@@ -50,10 +50,10 @@ export default function App() {
   }, []);
 
   // MODO DE DESENVOLVIMENTO: Descomente para pular a contagem regressiva
-  useEffect(() => {
-    setIsUnlocked(true);
-    setTransitionComplete(true);
-  }, []);
+  // useEffect(() => {
+  //   setIsUnlocked(true);
+  //   setTransitionComplete(true);
+  // }, []);
 
   const handleTransitionComplete = () => {
     setShowTransition(false);
