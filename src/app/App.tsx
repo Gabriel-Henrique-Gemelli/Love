@@ -8,7 +8,7 @@ import { MusicPlayer } from "./components/MusicPlayer";
 
 export default function App() {
   const targetDate = new Date("2026-03-09T00:00:00");
-  
+
   // State management
   const [timeLeft, setTimeLeft] = useState({
     days: 0,
@@ -50,10 +50,10 @@ export default function App() {
   }, []);
 
   // MODO DE DESENVOLVIMENTO: Descomente para pular a contagem regressiva
-  // useEffect(() => {
-  //   setIsUnlocked(true);
-  //   setTransitionComplete(true);
-  // }, []);
+  useEffect(() => {
+    setIsUnlocked(true);
+    setTransitionComplete(true);
+  }, []);
 
   const handleTransitionComplete = () => {
     setShowTransition(false);
